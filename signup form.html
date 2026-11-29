@@ -10,7 +10,7 @@
 <body>
   <header>
     <nav class="nav">
-      <a href="index.html"><img class="logo" src="images/logo.png" alt="Amplify"></a>
+      <a class="logo-link" href="index.html"><img class="logo" src="images/logo.png" alt="Amplify"></a>
       <ul class="nav-list">
         <li><a class="nav-button" href="ticket.html">ticket</a></li>
         <li><a class="nav-button" href="schedule.html">schedule</a></li>
@@ -30,22 +30,22 @@
       </div>
     </section>
 
-    <article class="content">
-      <form action="signup-thanks.html">
-        <section class="form-card">
+    <article class="form-page">
+      <form action="signup thanks.html">
+        <section class="form-card signup-form">
           <label class="form-label" for="name">Name</label>
-          <input class="form-input" type="text" id="name" name="name">
+          <input class="form-input" type="text" id="name" name="name" required>
 
           <label class="form-label" for="age">Age</label>
-          <input class="form-input" type="text" id="age" name="age">
+          <input class="form-input" type="number" id="age" name="age" min="1" required>
 
           <label class="form-label" for="about">About yourself</label>
-          <textarea class="form-input form-textarea" id="about" name="about"></textarea>
+          <textarea class="form-input form-textarea" id="about" name="about" required></textarea>
 
           <h2 class="form-label">Performance</h2>
           <div class="radio-row">
             <label class="radio-option">
-              <input class="radio-input" type="radio" name="performance" value="solo">
+              <input class="radio-input" type="radio" name="performance" value="solo" required>
               solo
             </label>
             <label class="radio-option">
@@ -57,7 +57,7 @@
           <h2 class="form-label">Music Rumble Participation</h2>
           <div class="radio-row">
             <label class="radio-option">
-              <input class="radio-input" type="radio" name="music-rumble" value="yes">
+              <input class="radio-input" type="radio" name="music-rumble" value="yes" required>
               Yes
             </label>
             <label class="radio-option">
