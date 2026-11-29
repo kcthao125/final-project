@@ -1,0 +1,694 @@
+/* =========================================================
+   AMPLIFY - styles.css
+   Fonts: BBH Bogle (headings, buttons), BBH Bartle (performer names),
+          Bayon (body text). All three are linked in each HTML file.
+   ========================================================= */
+
+/* ---------- Colors (from the Figma design) ---------- */
+:root {
+  --background: #1f2c36;
+  --mint: #66ffb0;
+  --cyan: #66fff0;
+  --pink: #fc1456;
+  --purple: #b429d6;
+  --dark-gray: #434343;
+  --light-gray: #d9d9d9;
+  --cream: #f5f1eb;
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* ---------- Page basics ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  background-image: url("images/wave.png");
+  background-repeat: repeat-y;
+  background-size: 100% auto;
+  color: var(--white);
+  font-family: "Bayon", sans-serif;
+  font-size: 24px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+/* ---------- Navigation (top of every page) ---------- */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 33px 28px;
+}
+
+.logo {
+  display: block;
+  width: 440px;
+}
+
+.nav-list {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 66px;
+  background-color: var(--mint);
+  color: var(--black);
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 24px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* "music rumble" and "community page" use smaller text so they fit on 2 lines */
+.nav-button-small {
+  font-size: 20px;
+}
+
+/* ---------- Banner (big photo with the page title on top) ---------- */
+.banner-image {
+  display: block;
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+}
+
+/* The negative top margin pulls the title up so it sits on the photo.
+   -130px + 100px line height + 30px bottom margin = 0, so nothing else moves. */
+.banner-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1200px;
+  margin: -130px auto 30px auto;
+  padding: 0 28px;
+}
+
+.banner-title {
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 96px;
+  line-height: 100px;
+}
+
+.banner-date {
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 40px;
+  line-height: 100px;
+}
+
+/* ---------- Content area under the banner ---------- */
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 28px 80px 28px;
+}
+
+.big-heading {
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 96px;
+  line-height: 100px;
+}
+
+/* ---------- Buttons ---------- */
+.pill-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 313px;
+  height: 99px;
+  background-color: var(--mint);
+  border-radius: 41px;
+  color: var(--black);
+  font-size: 64px;
+}
+
+.action-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 301px;
+  height: 118px;
+  border: none;
+  background-color: var(--mint);
+  color: var(--black);
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 40px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.back-button {
+  font-family: "Bayon", sans-serif;
+  font-size: 64px;
+}
+
+.action-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+
+/* ---------- Home page ---------- */
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+.hero-caption {
+  max-width: 850px;
+  margin: -130px auto 34px auto;
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 40px;
+  line-height: 48px;
+  text-align: center;
+  text-shadow: 0 2px 6px var(--black);
+}
+
+.date-section {
+  margin-top: 100px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 80px;
+}
+
+.link-column {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.link-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.link-label {
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 32px;
+}
+
+.who-card {
+  flex: 1;
+  max-width: 565px;
+  padding: 20px;
+  background-color: var(--cyan);
+  color: rgba(0, 0, 0, 0.8);
+  font-size: 24px;
+  line-height: 47px;
+  text-align: center;
+}
+
+.who-title {
+  font-size: 48px;
+}
+
+.who-name {
+  font-size: 36px;
+}
+
+.who-amplify {
+  font-size: 32px;
+}
+
+.meet-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-top: 120px;
+  color: var(--white);
+  text-decoration: none;
+}
+
+/* ---------- Ticket page ---------- */
+.pass-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1060px;
+  margin: 60px auto 0 auto;
+}
+
+.pass-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.pass-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 456px;
+  max-width: 100%;
+  height: 283px;
+  color: var(--black);
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 64px;
+  text-decoration: none;
+}
+
+.pass-one-day {
+  background-color: var(--mint);
+}
+
+.pass-three-day {
+  background-color: var(--purple);
+}
+
+.price {
+  font-size: 36px;
+  line-height: 65px;
+  text-align: center;
+}
+
+/* ---------- Form cards (payment and sign up) ---------- */
+.form-card {
+  max-width: 926px;
+  margin: 0 auto;
+  padding: 50px 54px;
+  background-color: var(--dark-gray);
+}
+
+.form-label {
+  display: block;
+  font-size: 64px;
+}
+
+.form-input {
+  display: block;
+  width: 100%;
+  height: 130px;
+  margin: 20px 0 60px 0;
+  padding: 0 20px;
+  border: none;
+  background-color: var(--light-gray);
+  color: var(--black);
+  font-family: "Bayon", sans-serif;
+  font-size: 48px;
+}
+
+.form-textarea {
+  height: 624px;
+  padding: 20px;
+  resize: vertical;
+}
+
+.or-text {
+  margin-bottom: 60px;
+  font-size: 64px;
+  text-align: center;
+}
+
+.paypal-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: var(--light-gray);
+}
+
+.paypal-image {
+  display: block;
+  width: 463px;
+  max-width: 100%;
+}
+
+.radio-row {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0 60px 0;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 48px;
+}
+
+.radio-input {
+  width: 43px;
+  height: 43px;
+  margin: 0;
+  accent-color: var(--mint);
+}
+
+/* ---------- Thank you pages ---------- */
+.thanks-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 585px;
+  padding: 40px;
+  background-color: var(--cream);
+  color: var(--black);
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 64px;
+  line-height: 80px;
+  text-align: center;
+}
+
+/* ---------- Sign up start page ---------- */
+.register-row {
+  display: flex;
+  justify-content: center;
+  padding: 100px 0 160px 0;
+}
+
+.register-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 456px;
+  max-width: 100%;
+  height: 283px;
+  background-color: var(--mint);
+  color: var(--black);
+  font-family: "BBH Bogle", sans-serif;
+  font-size: 64px;
+  text-decoration: none;
+}
+
+/* ---------- Schedule page ---------- */
+.schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  max-width: 875px;
+  margin: 0 auto;
+}
+
+.schedule-day {
+  padding: 24px 48px;
+  font-size: 36px;
+}
+
+.schedule-friday {
+  background-color: var(--cyan);
+  color: var(--black);
+}
+
+.schedule-saturday {
+  background-color: var(--pink);
+  color: var(--white);
+}
+
+.schedule-sunday {
+  background-color: var(--purple);
+  color: var(--white);
+}
+
+.schedule-heading {
+  font-size: 48px;
+}
+
+.schedule-day ul {
+  margin: 0;
+  padding-left: 40px;
+}
+
+/* ---------- Roster page (Music Rumble) ---------- */
+.performer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+}
+
+.performer {
+  width: 64%;
+  background-size: cover;
+  background-position: center;
+}
+
+.performer-left {
+  align-self: flex-start;
+}
+
+.performer-right {
+  align-self: flex-end;
+}
+
+/* dark tint over each photo so the white text is easy to read */
+.performer-text {
+  min-height: 345px;
+  padding: 30px 35px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.performer-name {
+  margin-bottom: 16px;
+  font-family: "BBH Bartle", sans-serif;
+  font-size: 36px;
+}
+
+.performer-bio {
+  font-size: 24px;
+  line-height: 34px;
+}
+
+.performer-brook {
+  background-image: url("images/brook.jpg");
+}
+
+.performer-jonah {
+  background-image: url("images/jonah-king.jpg");
+}
+
+.performer-monsune {
+  background-image: url("images/monsune.jpg");
+}
+
+.performer-mary-james {
+  background-image: url("images/mary-james-brown.jpg");
+}
+
+.performer-jake {
+  background-image: url("images/jake-whitewater.jpg");
+}
+
+.performer-hannah {
+  background-image: url("images/hannah-grove.jpg");
+}
+
+.performer-sarah {
+  background-image: url("images/sarah-gray.jpg");
+}
+
+/* ---------- Community page ---------- */
+.album-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.community-main-image {
+  display: block;
+  width: 805px;
+  max-width: 100%;
+  height: 453px;
+  object-fit: cover;
+}
+
+.photo-strip {
+  display: flex;
+  margin-top: 60px;
+}
+
+.photo-strip-image {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  height: 500px;
+  object-fit: cover;
+}
+
+.comment-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.comment {
+  flex: 1;
+  padding: 28px 18px;
+  background-color: var(--mint);
+  color: var(--black);
+  font-size: 28px;
+  text-align: center;
+}
+
+/* ---------- Album page ---------- */
+.album-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.album-photo {
+  display: block;
+  width: 33.33%;
+  height: 270px;
+  object-fit: cover;
+}
+
+/* ---------- About page ---------- */
+.about-text {
+  max-width: 1154px;
+}
+
+.about-heading {
+  margin-top: 40px;
+  font-size: 48px;
+}
+
+.about-paragraph {
+  margin-top: 12px;
+  font-size: 32px;
+  line-height: 44px;
+}
+
+.about-link {
+  color: var(--mint);
+  word-break: break-all;
+}
+
+/* =========================================================
+   PHONE LAYOUT - applies when the screen is 900px wide or less.
+   Same page, just stacked into one column with smaller text.
+   ========================================================= */
+@media (max-width: 900px) {
+  .nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .logo {
+    width: 300px;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .banner-image {
+    height: 300px;
+  }
+
+  .banner-text {
+    margin-top: -80px;
+  }
+
+  .banner-title {
+    font-size: 48px;
+    line-height: 50px;
+  }
+
+  .banner-date {
+    font-size: 24px;
+    line-height: 50px;
+  }
+
+  .big-heading {
+    font-size: 48px;
+    line-height: 52px;
+  }
+
+  .hero-image {
+    height: 360px;
+  }
+
+  .hero-caption {
+    margin-top: -90px;
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .info-row,
+  .album-row,
+  .pass-row,
+  .comment-row,
+  .meet-link {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .who-card {
+    max-width: 100%;
+  }
+
+  .performer {
+    width: 100%;
+  }
+
+  .form-card {
+    padding: 30px 20px;
+  }
+
+  .form-label,
+  .or-text {
+    font-size: 40px;
+  }
+
+  .radio-option {
+    font-size: 32px;
+  }
+
+  .thanks-box {
+    font-size: 40px;
+    line-height: 50px;
+  }
+
+  .action-row {
+    gap: 20px;
+  }
+
+  .action-button {
+    width: 45%;
+    height: 90px;
+  }
+
+  .photo-strip-image {
+    height: 260px;
+  }
+
+  .album-photo {
+    width: 50%;
+    height: 200px;
+  }
+
+  .about-paragraph {
+    font-size: 24px;
+    line-height: 34px;
+  }
+}

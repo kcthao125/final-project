@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amplify | Payment</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bayon&family=BBH+Bartle&family=BBH+Bogle&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Amplify"></a>
+      <ul class="nav-list">
+        <li><a class="nav-button" href="ticket.html">ticket</a></li>
+        <li><a class="nav-button" href="schedule.html">schedule</a></li>
+        <li><a class="nav-button nav-button-small" href="roster.html">music rumble</a></li>
+        <li><a class="nav-button" href="signup.html">sign up</a></li>
+        <li><a class="nav-button nav-button-small" href="community.html">community page</a></li>
+        <li><a class="nav-button" href="about.html">about</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <img class="banner-image" src="images/ticket-banner.jpg" alt="Concert crowd with stage lights">
+      <div class="banner-text">
+        <h1 class="banner-title">Ticket</h1>
+      </div>
+    </section>
+
+    <article class="content">
+      <form action="ticket-thanks.html">
+        <section class="form-card">
+          <h2 class="form-label">Card information</h2>
+          <input class="form-input" type="text" name="card-number" placeholder="Card number">
+          <input class="form-input" type="text" name="card-expiration" placeholder="Expiration date">
+          <input class="form-input" type="text" name="card-security-code" placeholder="Security code">
+
+          <p class="or-text">or</p>
+
+          <div class="paypal-box">
+            <img class="paypal-image" src="images/paypal.png" alt="Pay with PayPal">
+          </div>
+        </section>
+
+        <div class="action-row">
+          <a class="action-button back-button" href="ticket.html">&larr;</a>
+          <button class="action-button" type="submit">Submit</button>
+        </div>
+      </form>
+    </article>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amplify | Sign Up Form</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bayon&family=BBH+Bartle&family=BBH+Bogle&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Amplify"></a>
+      <ul class="nav-list">
+        <li><a class="nav-button" href="ticket.html">ticket</a></li>
+        <li><a class="nav-button" href="schedule.html">schedule</a></li>
+        <li><a class="nav-button nav-button-small" href="roster.html">music rumble</a></li>
+        <li><a class="nav-button" href="signup.html">sign up</a></li>
+        <li><a class="nav-button nav-button-small" href="community.html">community page</a></li>
+        <li><a class="nav-button" href="about.html">about</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <img class="banner-image" src="images/signup-banner.jpg" alt="Singer on stage with a microphone">
+      <div class="banner-text">
+        <h1 class="banner-title">Sign up</h1>
+      </div>
+    </section>
+
+    <article class="content">
+      <form action="signup-thanks.html">
+        <section class="form-card">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-input" type="text" id="name" name="name">
+
+          <label class="form-label" for="age">Age</label>
+          <input class="form-input" type="text" id="age" name="age">
+
+          <label class="form-label" for="about">About yourself</label>
+          <textarea class="form-input form-textarea" id="about" name="about"></textarea>
+
+          <h2 class="form-label">Performance</h2>
+          <div class="radio-row">
+            <label class="radio-option">
+              <input class="radio-input" type="radio" name="performance" value="solo">
+              solo
+            </label>
+            <label class="radio-option">
+              <input class="radio-input" type="radio" name="performance" value="band">
+              Band/group
+            </label>
+          </div>
+
+          <h2 class="form-label">Music Rumble Participation</h2>
+          <div class="radio-row">
+            <label class="radio-option">
+              <input class="radio-input" type="radio" name="music-rumble" value="yes">
+              Yes
+            </label>
+            <label class="radio-option">
+              <input class="radio-input" type="radio" name="music-rumble" value="no">
+              No
+            </label>
+          </div>
+        </section>
+
+        <div class="action-row">
+          <a class="action-button back-button" href="signup.html">&larr;</a>
+          <button class="action-button" type="submit">Submit</button>
+        </div>
+      </form>
+    </article>
+  </main>
+
+</body>
+</html>

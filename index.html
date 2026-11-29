@@ -1,83 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Amplify | Dec 19-21 | Milwaukee</title>
-  <meta name="description" content="Amplify cultivates the current and potential music talents of the Milwaukee area. Dec 19-21.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="home.css">
+  <title>Amplify | Home</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bayon&family=BBH+Bartle&family=BBH+Bogle&display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <header class="site-header">
-    <a class="site-header__logo" href="home.html" aria-label="Amplify home">A</a>
-
-    <nav class="site-nav" aria-label="Main">
-      <ul class="site-nav__list">
-        <li><a class="btn btn--small" href="#schedule">Schedule</a></li>
-        <li><a class="btn btn--small" href="#performers">Performers</a></li>
-        <li><a class="btn btn--small" href="#register">Sign-up</a></li>
-        <li><a class="btn btn--small" href="#merch">Merch</a></li>
+  <header>
+    <nav class="nav">
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Amplify"></a>
+      <ul class="nav-list">
+        <li><a class="nav-button" href="ticket.html">ticket</a></li>
+        <li><a class="nav-button" href="schedule.html">schedule</a></li>
+        <li><a class="nav-button nav-button-small" href="roster.html">music rumble</a></li>
+        <li><a class="nav-button" href="signup.html">sign up</a></li>
+        <li><a class="nav-button nav-button-small" href="community.html">community page</a></li>
+        <li><a class="nav-button" href="about.html">about</a></li>
       </ul>
     </nav>
-
-    <a class="btn btn--tickets" href="#tickets">Tickets</a>
   </header>
 
-  <main>
-
-    <!-- Hero -->
-    <section class="hero" aria-labelledby="hero-title">
-      <h1 class="hero__title" id="hero-title">Amplify</h1>
-      <p class="hero__tagline">
-        Cultivating the current and potential music talents in the Milwaukee area
-      </p>
+  <main class="content">
+    <section>
+      <img class="hero-image" src="images/home-crowd.jpg" alt="Crowd at a music festival seen from above">
+      <p class="hero-caption">Cultivating the current and potential music talents in the Milwaukee area</p>
     </section>
 
-    <!-- Schedule -->
-    <section class="schedule" id="schedule" aria-labelledby="schedule-title">
-      <div class="card schedule__card">
-        <h2 class="schedule__title" id="schedule-title">
-          Schedule (Dec 19-21)
-          <span class="schedule__days">Friday-Sunday</span>
-        </h2>
-      </div>
-    </section>
+    <section class="date-section">
+      <h1 class="big-heading">December 19–21, 2026</h1>
 
-    <!-- Performers -->
-    <section class="performers" id="performers" aria-labelledby="performers-title">
-      <div class="performers__inner">
-        <h2 class="performers__title" id="performers-title">Performers</h2>
-        <div class="card performers__card">
-          <ul class="performers__list">
-            <li>Brook (Soul King)</li>
-            <li>Jonah King</li>
-            <li aria-hidden="true">X</li>
-            <li>Mary &amp; James Brown</li>
-            <li>Jake Whitewater</li>
-            <li>Hannah Grove</li>
-            <li>Sarah Gray</li>
-          </ul>
+      <div class="info-row">
+        <div class="link-column">
+          <a class="link-group" href="schedule.html">
+            <p class="link-label">Full schedule</p>
+            <span class="pill-button">&rarr;</span>
+          </a>
+          <a class="link-group" href="roster.html">
+            <p class="link-label">Full roster</p>
+            <span class="pill-button">&rarr;</span>
+          </a>
+          <a class="link-group" href="signup.html">
+            <p class="link-label">Sign up</p>
+            <span class="pill-button">&rarr;</span>
+          </a>
         </div>
+
+        <article class="who-card">
+          <h2 class="who-title">WHo ARe WE?</h2>
+          <p><span class="who-name">VVaveLength</span>, a non-profit organization seeking to give back to the Milwaukee community through music. It was created when a group of friends began a tradition of busking as a hobby to promote their band. Throughout this process, they encountered many other buskers and would “battle” it out with each other, giving the audience a chance to participate as well. As the years went on, this tradition kept growing, going from spontaneous music nights to a bigger organized event. The event kept on growing and became what is now called <span class="who-amplify">“Amplify.”</span> The amplification of both Milwaukee artists and audiences.</p>
+        </article>
       </div>
     </section>
 
-    <!-- Register -->
-    <section class="register" id="register" aria-labelledby="register-title">
-      <h2 class="register__title" id="register-title">Interested in performing?</h2>
-      <a class="btn btn--register" href="#register-form">Register</a>
+    <section>
+      <a class="meet-link" href="community.html">
+        <h2 class="big-heading">Meet the community</h2>
+        <span class="pill-button">&rarr;</span>
+      </a>
     </section>
-
   </main>
-
-  <footer class="site-footer">
-    <a class="site-footer__about" href="#about">About</a>
-  </footer>
 
 </body>
 </html>

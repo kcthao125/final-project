@@ -1,56 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Checkout | Amplify</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bayon&display=swap">
+  <title>Amplify | Schedule</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bayon&family=BBH+Bartle&family=BBH+Bogle&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <header class="site-header">
-    <a href="index.html">
-      <img class="logo" src="images/Amplify (purple 2) 2.png" alt="Amplify logo">
-    </a>
-    <nav class="site-nav">
-      <ul class="nav-list nav-list-left">
-        <li><a class="nav-link" href="index.html">Schedule</a></li>
-        <li><a class="nav-link" href="roster.html">Music Rumble</a></li>
-        <li><a class="nav-link" href="sign-up.html">Sign-Up</a></li>
-        <li><a class="nav-link" href="#">Merch</a></li>
+  <header>
+    <nav class="nav">
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Amplify"></a>
+      <ul class="nav-list">
+        <li><a class="nav-button" href="ticket.html">ticket</a></li>
+        <li><a class="nav-button" href="schedule.html">schedule</a></li>
+        <li><a class="nav-button nav-button-small" href="roster.html">music rumble</a></li>
+        <li><a class="nav-button" href="signup.html">sign up</a></li>
+        <li><a class="nav-button nav-button-small" href="community.html">community page</a></li>
+        <li><a class="nav-button" href="about.html">about</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-
-    <section class="tickets-hero">
-      <h1 class="tickets-title">Tickets</h1>
+    <section>
+      <img class="banner-image" src="images/schedule-banner.jpg" alt="Stage lights at a concert">
+      <div class="banner-text">
+        <h1 class="banner-title">Schedule</h1>
+        <p class="banner-date">December 19-21, 2026</p>
+      </div>
     </section>
 
-    <section class="checkout-card">
-      <form class="card-form">
-        <h2 class="card-title">Card information</h2>
-        <input class="card-input" type="text" placeholder="Card number">
-        <input class="card-input" type="text" placeholder="Expiration date">
-        <input class="card-input" type="text" placeholder="Security code">
-      </form>
+    <article class="content">
+      <section class="schedule-list">
+        <section class="schedule-day schedule-friday">
+          <h2 class="schedule-heading">Friday (10am-9pm):</h2>
+          <ul>
+            <li>10am - Festival Opens</li>
+            <li>11am - opening Performers</li>
+            <li>12pm-3pm - Music Rumble (Round 1)
+              <ul>
+                <li>first 3 performers</li>
+              </ul>
+            </li>
+            <li>3-4pm - break</li>
+            <li>4pm-7pm - music rumble (round 2)
+              <ul>
+                <li>last 3 performers</li>
+              </ul>
+            </li>
+            <li>7pm-8pm - Closing Performers</li>
+            <li>8pm-9pm - Close
+              <ul>
+                <li>Announce round 3 performers</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
 
-      <p class="or-text">or</p>
+        <section class="schedule-day schedule-saturday">
+          <h2 class="schedule-heading">Saturday (10am-9pm):</h2>
+          <ul>
+            <li>10am - Festival Opens</li>
+            <li>11am-1pm - opening Performers</li>
+            <li>1pm-3pm - Music Rumble (Round 3)
+              <ul>
+                <li>first 2 performers</li>
+              </ul>
+            </li>
+            <li>3pm-4pm - break</li>
+            <li>4pm-6pm - music rumble (round 4)
+              <ul>
+                <li>last 2 performers</li>
+              </ul>
+            </li>
+            <li>6pm-8pm - Special Performance</li>
+            <li>8pm-9pm - Close
+              <ul>
+                <li>Announce round 5 performers</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
 
-      <a class="paypal-button" href="#">
-        <img class="paypal-logo" src="images/image 4.png" alt="PayPal">
-      </a>
-    </section>
-
-    <a class="back-button" href="tickets.html">&larr;</a>
-
+        <section class="schedule-day schedule-sunday">
+          <h2 class="schedule-heading">Sunday (10am-9pm):</h2>
+          <ul>
+            <li>10am - Festival Opens</li>
+            <li>11am-1pm - opening Performers</li>
+            <li>1pm-3pm - Music Rumble (Round 5)
+              <ul>
+                <li>final 2 performers</li>
+              </ul>
+            </li>
+            <li>3-4pm - break</li>
+            <li>4pm-5pm - music rumble (finale)
+              <ul>
+                <li>Announcing winners</li>
+              </ul>
+            </li>
+            <li>7pm-8pm - Closing Performers</li>
+            <li>8pm-9pm - Close</li>
+          </ul>
+        </section>
+      </section>
+    </article>
   </main>
-
-  <footer class="site-footer checkout-footer">
-    <a class="about-link" href="about.html">About</a>
-  </footer>
 
 </body>
 </html>
